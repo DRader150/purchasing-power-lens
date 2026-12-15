@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T01:55:09Z",
+  "generatedAt": "2026-12-15T10:04:04Z",
   "siteName": "Purchasing Power Lens",
   "explainerUrl": "https://drader150.github.io/The-Debt-Based-Monetary-System-for-Everyday-People/",
   "explainerRepo": "https://github.com/DRader150/The-Debt-Based-Monetary-System-for-Everyday-People",
@@ -3223,7 +3223,7 @@
       ],
       [
         "2026-12",
-        3802.3999
+        3726.8
       ]
     ]
   },
@@ -3811,15 +3811,15 @@
       ],
       [
         "2026-12",
-        50226.672857
+        49050.941429
       ]
     ]
   },
   "foodBasket": {
     "kcalPerWeek": 13765.2,
     "kcalPerDay": 1966.5,
-    "latestMonth": "2026-10",
-    "latestCost": 29.38,
+    "latestMonth": "2026-11",
+    "latestCost": 29.75,
     "recipe": [
       {
         "name": "Dried beans, any type",
@@ -3829,8 +3829,8 @@
         "qtyUnit": "lb",
         "kcalPerUnit": 1546.78,
         "energyNote": "USDA black beans, mature seeds, raw, 341 kcal/100 g, as a stand-in for the BLS any-type dried-bean price. Other dry beans are about 337\u2013347 kcal/100 g.",
-        "latestPrice": 1.68,
-        "latestLineCost": 3.36
+        "latestPrice": 1.615,
+        "latestLineCost": 3.23
       },
       {
         "name": "White all-purpose flour",
@@ -3840,8 +3840,8 @@
         "qtyUnit": "lb",
         "kcalPerUnit": 1651.1,
         "energyNote": "USDA wheat flour, all-purpose, enriched, 364 kcal/100 g.",
-        "latestPrice": 0.536,
-        "latestLineCost": 0.536
+        "latestPrice": 0.525,
+        "latestLineCost": 0.525
       },
       {
         "name": "White pan bread",
@@ -3851,8 +3851,8 @@
         "qtyUnit": "lb",
         "kcalPerUnit": 1206.58,
         "energyNote": "USDA white bread, commercially prepared, 266 kcal/100 g.",
-        "latestPrice": 1.861,
-        "latestLineCost": 1.861
+        "latestPrice": 1.875,
+        "latestLineCost": 1.875
       },
       {
         "name": "Dry spaghetti and macaroni",
@@ -3862,8 +3862,8 @@
         "qtyUnit": "lb",
         "kcalPerUnit": 1682.86,
         "energyNote": "USDA dry enriched pasta, 371 kcal/100 g.",
-        "latestPrice": 1.384,
-        "latestLineCost": 0.692
+        "latestPrice": 1.398,
+        "latestLineCost": 0.699
       },
       {
         "name": "Eggs, grade A large",
@@ -3873,8 +3873,8 @@
         "qtyUnit": "dozen",
         "kcalPerUnit": 858.0,
         "energyNote": "USDA whole raw egg, 143 kcal/100 g, times a 50 g large egg, times 12.",
-        "latestPrice": 2.32,
-        "latestLineCost": 2.32
+        "latestPrice": 2.301,
+        "latestLineCost": 2.301
       },
       {
         "name": "Ground chuck, 100% beef",
@@ -3884,8 +3884,8 @@
         "qtyUnit": "lb",
         "kcalPerUnit": 1152.14,
         "energyNote": "USDA raw ground beef, 80% lean / 20% fat, 254 kcal/100 g, used as a proxy for BLS ground chuck.",
-        "latestPrice": 6.733,
-        "latestLineCost": 6.733
+        "latestPrice": 6.729,
+        "latestLineCost": 6.729
       },
       {
         "name": "Whole fresh chicken",
@@ -3895,8 +3895,8 @@
         "qtyUnit": "lb",
         "kcalPerUnit": 975.24,
         "energyNote": "USDA broiler meat and skin, raw, 215 kcal/100 g (about NDB 171447). Applied to purchase weight; bone is not removed, so edible kcal are lower.",
-        "latestPrice": 2.026,
-        "latestLineCost": 4.052
+        "latestPrice": 2.014,
+        "latestLineCost": 4.028
       },
       {
         "name": "Sliced bacon",
@@ -3906,8 +3906,8 @@
         "qtyUnit": "lb",
         "kcalPerUnit": 1782.65,
         "energyNote": "USDA pork, cured, bacon, unprepared, 393 kcal/100 g (FDC 168277).",
-        "latestPrice": 6.686,
-        "latestLineCost": 3.343
+        "latestPrice": 6.359,
+        "latestLineCost": 3.1795
       },
       {
         "name": "Bananas",
@@ -3917,8 +3917,8 @@
         "qtyUnit": "lb",
         "kcalPerUnit": 403.7,
         "energyNote": "USDA bananas, raw, 89 kcal/100 g.",
-        "latestPrice": 0.655,
-        "latestLineCost": 1.31
+        "latestPrice": 0.645,
+        "latestLineCost": 1.29
       },
       {
         "name": "Field-grown tomatoes",
@@ -3928,8 +3928,8 @@
         "qtyUnit": "lb",
         "kcalPerUnit": 81.65,
         "energyNote": "USDA red tomatoes, raw, 18 kcal/100 g.",
-        "latestPrice": 2.084,
-        "latestLineCost": 3.126
+        "latestPrice": 2.532,
+        "latestLineCost": 3.798
       },
       {
         "name": "Whole milk",
@@ -3939,8 +3939,8 @@
         "qtyUnit": "gallon",
         "kcalPerUnit": 2381.44,
         "energyNote": "USDA whole milk, 3.25% fat, 61 kcal/100 g. One cup taken as 244 g, 16 cups in a gallon.",
-        "latestPrice": 4.101,
-        "latestLineCost": 2.0505
+        "latestPrice": 4.187,
+        "latestLineCost": 2.0935
       }
     ]
   },
@@ -5943,7 +5943,7 @@
         ],
         [
           "2026-12",
-          86.72
+          85.293333
         ]
       ]
     },
@@ -7700,6 +7700,10 @@
         [
           "2026-11",
           3.82
+        ],
+        [
+          "2026-12",
+          3.464
         ]
       ]
     },
@@ -9284,6 +9288,10 @@
         [
           "2026-11",
           5.905
+        ],
+        [
+          "2026-12",
+          5.286
         ]
       ]
     },
@@ -11592,6 +11600,10 @@
         [
           "2026-10",
           0.19
+        ],
+        [
+          "2026-11",
+          0.194
         ]
       ]
     },
@@ -12988,6 +13000,10 @@
         [
           "2026-10",
           337.412
+        ],
+        [
+          "2026-11",
+          339.487
         ]
       ]
     },
@@ -14484,6 +14500,10 @@
         [
           "2026-10",
           29.3835
+        ],
+        [
+          "2026-11",
+          29.748
         ]
       ]
     },
@@ -18040,6 +18060,10 @@
         [
           "2026-10",
           179.924
+        ],
+        [
+          "2026-11",
+          180.315
         ]
       ]
     },
@@ -20008,6 +20032,10 @@
         [
           "2026-10",
           98.893
+        ],
+        [
+          "2026-11",
+          97.755
         ]
       ]
     }
@@ -25682,7 +25710,7 @@
             ],
             [
               "2026-12",
-              1255.787808
+              1230.820056
             ]
           ]
         },
@@ -27687,7 +27715,7 @@
             ],
             [
               "2026-12",
-              4020.787086
+              3888.314807
             ]
           ]
         }
@@ -28284,7 +28312,7 @@
             ],
             [
               "2026-12",
-              50226.672857
+              49050.941429
             ]
           ]
         }
@@ -31720,6 +31748,10 @@
             [
               "2026-11",
               0.042739
+            ],
+            [
+              "2026-12",
+              0.040613
             ]
           ]
         },
@@ -33468,6 +33500,10 @@
             ],
             [
               "2026-11",
+              0.023809523809523808
+            ],
+            [
+              "2026-12",
               0.023809523809523808
             ]
           ],
@@ -39144,7 +39180,7 @@
             ],
             [
               "2026-12",
-              0.526463
+              0.533575
             ]
           ]
         }
@@ -41458,6 +41494,10 @@
             [
               "2026-10",
               172.526316
+            ],
+            [
+              "2026-11",
+              169.381443
             ]
           ]
         }
@@ -45063,6 +45103,10 @@
             [
               "2026-10",
               316.364381
+            ],
+            [
+              "2026-11",
+              318.653019
             ]
           ]
         },
@@ -48656,6 +48700,10 @@
             [
               "2026-10",
               344.715015
+            ],
+            [
+              "2026-11",
+              344.429009
             ]
           ]
         }
